@@ -19,6 +19,10 @@ siyuantang@xmu.edu.cn, 1992.siyuan.tang@gmail.com
 
 ### Preprints and publications
 
+- Effective equidistribution of expanding horocycle segments in genus two. <strong>Preprint</strong>. [[pdf]](../EffectiveHorocycleEquidistribution.pdf)
+
+- Effective density on expanding horocycle segments in genus two. <strong>Preprint</strong>. [[pdf]](../EffectiveHorocycleDensity.pdf)
+
 - Effective exponential drifts on strata of abelian differentials. <strong>Preprint</strong>. [[pdf]](../MargulisFunction.pdf)
 
 - Effective density of surfaces near Teichmüller curves. <strong>Preprint</strong>.  [[pdf]](../EffectiveDensity.pdf)
