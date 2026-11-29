@@ -1,10 +1,10 @@
 
 
-Hello! I'm Siyuan Tang. I did my PhD with Prof. David Fisher at Indiana University Bloomington in 2022.
+Hello! I’m Siyuan Tang. I am currently an assistant professor at Xiamen University.
 
-I'm interested in dynamical systems. So far, I mainly focused on understanding the orbit behavior and the measure classification of the homogeneous spaces and moduli spaces. For example, if we know that a long orbit of some action on some algebraic or geometric objects, what can we say about this orbit? Is it possible to be dense or evenly distributed in a meaningful way?  It turns out that such problems are related to [Ratner's theorem](https://en.wikipedia.org/wiki/Ratner%27s_theorems) and [Eskin-Mirzakhani-Mohammadi’s theorem](https://arxiv.org/pdf/1502.05654).  
+My research interests lie in dynamical systems. So far, I have mainly focused on understanding orbit behavior and measure classification on homogeneous spaces and moduli spaces. For example, given a long orbit of a group action on an algebraic or geometric object, what can we say about that orbit? Can it be dense, or equidistributed in a meaningful sense? These questions turn out to be related to [Ratner's theorem](https://en.wikipedia.org/wiki/Ratner%27s_theorems) and [Eskin-Mirzakhani-Mohammadi’s theorem](https://arxiv.org/pdf/1502.05654).
 
-I am a postdoc member of mathematics at Peking University. 
+I completed my PhD with Prof. David Fisher at Indiana University Bloomington in 2022. I was a postdoctoral fellow at Peking University until 2025.
 
 ### How to reach me
 
