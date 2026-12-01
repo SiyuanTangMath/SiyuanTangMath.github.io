@@ -175,6 +175,11 @@ main:focus { outline: none; }
     padding-inline: var(--gutter);
 }
 
+#page-top .content-column {
+    --measure: 61rem;
+    --gutter: clamp(1rem, 3.5vw, 3.75rem);
+}
+
 .page-content { padding-block: clamp(2.5rem, 6vw, 5rem) 4rem; }
 
 .eyebrow {
@@ -191,7 +196,7 @@ main:focus { outline: none; }
     row-gap: .1em;
     align-items: baseline;
     margin-bottom: .75rem;
-    font-size: clamp(2.375rem, 5.8vw, 3.75rem);
+    font-size: clamp(2.125rem, 4.75vw, 3.25rem);
     letter-spacing: -.045em;
 }
 
