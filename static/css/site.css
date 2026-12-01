@@ -50,7 +50,7 @@ h1, h2 {
     font-weight: 700;
 }
 
-h1 { font-size: clamp(1.875rem, 3.3vw, 3rem); }
+h1 { font-size: clamp(1.625rem, 2.8vw, 2.625rem); }
 h2 { font-size: clamp(1.25rem, 2.4vw, 1.625rem); }
 
 h1, h2, .paper-title { text-wrap: pretty; }
@@ -196,14 +196,11 @@ main:focus { outline: none; }
     row-gap: .1em;
     align-items: baseline;
     margin-bottom: .75rem;
-    font-size: clamp(2.125rem, 4.75vw, 3.25rem);
+    font-size: clamp(1.875rem, 4.25vw, 2.75rem);
     letter-spacing: -.045em;
 }
 
-.home-title span[lang] {
-    font-size: .62em;
-    letter-spacing: 0;
-}
+.home-title span[lang] { letter-spacing: 0; }
 
 .intro { margin-bottom: 1.15rem; }
 
