@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://siyuantangmath.github.io/preprints.xml</id>
+  <title>Siyuan Tang — Preprint updates</title>
+  <updated>2026-12-13T01:21:03+08:00</updated>
+  <author>
+    <name>Siyuan Tang</name>
+    <uri>https://siyuantangmath.github.io/</uri>
+  </author>
+  <link rel="self" type="application/atom+xml" href="https://siyuantangmath.github.io/preprints.xml"/>
+  <link rel="alternate" type="text/html" href="https://siyuantangmath.github.io/publications.html"/>
+  <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+  <entry>
+    <id>https://siyuantangmath.github.io/equidistribution-of-expanding-horocycle-segments-in-strata-of-abelian-differentials.html</id>
+    <title>Equidistribution of expanding horocycle segments in strata of Abelian differentials</title>
+    <updated>2026-12-13T01:21:03+08:00</updated>
+    <link rel="alternate" type="text/html" href="https://siyuantangmath.github.io/equidistribution-of-expanding-horocycle-segments-in-strata-of-abelian-differentials.html"/>
+    <link rel="enclosure" type="application/pdf" href="https://siyuantangmath.github.io/HorocycleEquidistributionStrata.pdf"/>
+    <summary>This preprint addresses Forni’s conjecture on how a fixed horocycle segment equidistributes under the Teichmüller flow.</summary>
+  </entry>
+  <entry>
+    <id>https://siyuantangmath.github.io/equidistribution-of-expanding-horocycle-segments-in-the-principal-stratum-of-genus-two.html</id>
+    <title>Equidistribution of expanding horocycle segments in the principal stratum of genus two</title>
+    <updated>2026-12-12T18:08:47+08:00</updated>
+    <link rel="alternate" type="text/html" href="https://siyuantangmath.github.io/equidistribution-of-expanding-horocycle-segments-in-the-principal-stratum-of-genus-two.html"/>
+    <link rel="enclosure" type="application/pdf" href="https://siyuantangmath.github.io/HorocycleEquidistributionH11.pdf"/>
+    <summary>The paper gives a uniform criterion for convergence to Masur–Veech measure in the principal stratum of genus two when the origin varies.</summary>
+  </entry>
+  <entry>
+    <id>https://siyuantangmath.github.io/effective-density-on-expanding-horocycle-segments-in-the-stratum-h11.html</id>
+    <title>Effective density on expanding horocycle segments in the stratum H(1,1)</title>
+    <updated>2026-12-12T16:57:11+08:00</updated>
+    <link rel="alternate" type="text/html" href="https://siyuantangmath.github.io/effective-density-on-expanding-horocycle-segments-in-the-stratum-h11.html"/>
+    <link rel="enclosure" type="application/pdf" href="https://siyuantangmath.github.io/EffectiveHorocycleDensityH11.pdf"/>
+    <summary>The paper studies effective density in thick parts of H₁(1,1), with an exception near eigenform loci of controlled discriminant.</summary>
+  </entry>
+  <entry>
+    <id>https://siyuantangmath.github.io/effective-equidistribution-of-expanding-horocycle-segments-in-genus-two.html</id>
+    <title>Effective equidistribution of expanding horocycle segments in genus two</title>
+    <updated>2026-12-12T17:02:03+08:00</updated>
+    <link rel="alternate" type="text/html" href="https://siyuantangmath.github.io/effective-equidistribution-of-expanding-horocycle-segments-in-genus-two.html"/>
+    <link rel="enclosure" type="application/pdf" href="https://siyuantangmath.github.io/EffectiveHorocycleEquidistribution.pdf"/>
+    <summary>The paper gives a logarithmic error rate for equidistribution of expanding unit horocycle segments in H₁(2).</summary>
+  </entry>
+  <entry>
+    <id>https://siyuantangmath.github.io/effective-density-on-expanding-horocycle-segments-in-genus-two.html</id>
+    <title>Effective density on expanding horocycle segments in genus two</title>
+    <updated>2026-12-12T17:02:03+08:00</updated>
+    <link rel="alternate" type="text/html" href="https://siyuantangmath.github.io/effective-density-on-expanding-horocycle-segments-in-genus-two.html"/>
+    <link rel="enclosure" type="application/pdf" href="https://siyuantangmath.github.io/EffectiveHorocycleDensity.pdf"/>
+    <summary>The paper studies effective density in thick parts of H₁(2), with an exception near closed orbits of controlled discriminant.</summary>
+  </entry>
+</feed>

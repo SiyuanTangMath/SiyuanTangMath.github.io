@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://siyuantangmath.github.io/sitemap.xml
+Sitemap: https://siyuantangmath.github.io/preprints.xml
