@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://siyuantangmath.github.io/preprints.xml</id>
   <title>Siyuan Tang — Preprint updates</title>
-  <updated>2026-12-17T19:24:36+08:00</updated>
+  <updated>2026-12-17T20:17:53+08:00</updated>
   <author>
     <name>Siyuan Tang</name>
     <uri>https://siyuantangmath.github.io/</uri>
@@ -29,10 +29,12 @@
   <entry>
     <id>https://siyuantangmath.github.io/effective-density-on-expanding-horocycle-segments-in-the-stratum-h11.html</id>
     <title>Effective density on expanding horocycle segments in the stratum H(1,1)</title>
-    <updated>2026-12-12T16:57:11+08:00</updated>
+    <author><name>Yao-Qiang Li</name></author>
+    <author><name>Siyuan Tang</name></author>
+    <updated>2026-12-17T20:17:53+08:00</updated>
     <link rel="alternate" type="text/html" href="https://siyuantangmath.github.io/effective-density-on-expanding-horocycle-segments-in-the-stratum-h11.html"/>
     <link rel="enclosure" type="application/pdf" href="https://siyuantangmath.github.io/EffectiveHorocycleDensityH11.pdf"/>
-    <summary>The paper studies effective density in thick parts of H₁(1,1), with an exception near eigenform loci of controlled discriminant.</summary>
+    <summary>We prove effective density of expanding unit horocycle segments in thick parts of the genus-two stratum H₁(1,1) unless the initial point lies near an eigenform locus of controlled discriminant. The proof combines three splittings into slit tori, horocycle estimates for pairs of lattices, and exponential mixing of the Teichmüller flow.</summary>
   </entry>
   <entry>
     <id>https://siyuantangmath.github.io/effective-equidistribution-of-expanding-horocycle-segments-in-genus-two.html</id>
