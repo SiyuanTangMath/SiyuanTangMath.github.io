@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://siyuantangmath.github.io/preprints.xml</id>
   <title>Siyuan Tang — Preprint updates</title>
-  <updated>2026-12-13T01:21:03+08:00</updated>
+  <updated>2026-12-17T19:24:36+08:00</updated>
   <author>
     <name>Siyuan Tang</name>
     <uri>https://siyuantangmath.github.io/</uri>
@@ -45,9 +45,11 @@
   <entry>
     <id>https://siyuantangmath.github.io/effective-density-on-expanding-horocycle-segments-in-genus-two.html</id>
     <title>Effective density on expanding horocycle segments in genus two</title>
-    <updated>2026-12-12T17:02:03+08:00</updated>
+    <author><name>Yao-Qiang Li</name></author>
+    <author><name>Siyuan Tang</name></author>
+    <updated>2026-12-17T19:24:36+08:00</updated>
     <link rel="alternate" type="text/html" href="https://siyuantangmath.github.io/effective-density-on-expanding-horocycle-segments-in-genus-two.html"/>
     <link rel="enclosure" type="application/pdf" href="https://siyuantangmath.github.io/EffectiveHorocycleDensity.pdf"/>
-    <summary>The paper studies effective density in thick parts of H₁(2), with an exception near closed orbits of controlled discriminant.</summary>
+    <summary>We prove effective density of expanding unit horocycle segments in thick parts of the genus-two stratum H₁(2) unless the initial point lies near a closed SL₂(ℝ)-orbit of controlled discriminant. The proof combines arithmetic tests on four cylinder splittings, two successive twists, and exponential mixing of the Teichmüller flow.</summary>
   </entry>
 </feed>
