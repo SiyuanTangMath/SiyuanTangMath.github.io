@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trivial zeros, projective traces, and Selberg’s eigenvalue conjecture | Siyuan Tang</title>
+    <meta name="description" content="Siyuan Tang’s preprint gives two deductions of Selberg’s one-quarter bound from the cover theorem in the Lean development constantterm/gln.">
+    <meta name="author" content="Siyuan Tang">
+    <link rel="canonical" href="https://siyuantangmath.github.io/trivial-zeros-projective-traces-and-selbergs-eigenvalue-conjecture.html">
+    <meta name="citation_title" content="Trivial zeros, projective traces, and Selberg’s eigenvalue conjecture">
+    <meta name="citation_author" content="Siyuan Tang">
+    <meta name="citation_publication_date" content="2026/12/30">
+    <meta name="citation_online_date" content="2026/12/30">
+    <meta name="citation_pdf_url" content="https://siyuantangmath.github.io/SelbergTrivialZerosAndProjectiveTracesWithProofs.pdf">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "@id": "https://siyuantangmath.github.io/trivial-zeros-projective-traces-and-selbergs-eigenvalue-conjecture.html#article",
+        "mainEntityOfPage": "https://siyuantangmath.github.io/trivial-zeros-projective-traces-and-selbergs-eigenvalue-conjecture.html",
+        "headline": "Trivial zeros, projective traces, and Selberg’s eigenvalue conjecture",
+        "abstract": "We deduce Selberg’s eigenvalue conjecture for the full scalar spectrum of congruence quotients of the upper half-plane from the cover theorem in the anonymous Lean development constantterm/gln. The proof compares the trivial zeros forced by a Maass cusp form with the poles available in a second completion of the same partial Euler product. The first argument uses a Mellin transform of a finite sum of rational translates. The second integrates the squared modulus of that sum; to identify the unramified Euler factors it suffices to match the absolute squares of the normalized Hecke eigenvalues. A constraint on three-dimensional rotations then excludes the entire complementary interval. Independently of the cover theorem, we determine the exact orders of the trivial zeros sufficiently far to the left and hence all gamma shifts modulo 2ℤ of any reflected completion, with multiplicities. Both deductions of the spectral bound use the same two arithmetic inputs. We do not assume the Grand Riemann Hypothesis (GRH). Given the two inputs, neither deduction uses the location of the zeros of the completed L-function.",
+        "author": {
+            "@type": "Person",
+            "@id": "https://siyuantangmath.github.io/#siyuan-tang",
+            "name": "Siyuan Tang",
+            "url": "https://siyuantangmath.github.io/"
+        },
+        "creativeWorkStatus": "Preprint",
+        "dateCreated": "2026-12-30",
+        "datePublished": "2026-12-30",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "encoding": {
+            "@type": "MediaObject",
+            "encodingFormat": "application/pdf",
+            "contentUrl": "https://siyuantangmath.github.io/SelbergTrivialZerosAndProjectiveTracesWithProofs.pdf"
+        }
+    }
+    </script>
+    <link rel="icon" href="static/assets/favicon.ico">
+    <meta name="theme-color" content="#f9fafb">
+    <link rel="stylesheet" href="static/css/site.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="site-nav" id="mainNav" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a class="site-brand" href="/">
+                <span class="brand-mark" aria-hidden="true">ST</span>
+                <span>Siyuan Tang</span>
+            </a>
+            <ul class="nav-list" role="list">
+                <li><a class="nav-link" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-7h6v7"/></svg><span>Home</span></a></li>
+                <li><a class="nav-link is-section" href="publications.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h10l3 3v15H6z"/><path d="M9 9h7M9 13h7M9 17h5"/></svg><span>Publications</span></a></li>
+                <li><a class="nav-link" href="notes.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h13v18H7a3 3 0 0 1 0-6h13M7 3a3 3 0 0 0-3 3v12M9 7h7"/></svg><span>Notes</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+        <article class="page-content content-column paper-article" aria-labelledby="page-title">
+            <header class="paper-header">
+                <h1 id="page-title">Trivial zeros, projective traces, and Selberg’s eigenvalue conjecture</h1>
+                <p class="paper-author">Siyuan Tang</p>
+                <p class="paper-meta">Preprint · Manuscript dated <time datetime="2026-12-30">30 December 2026</time></p>
+            </header>
+
+            <section class="paper-abstract" aria-labelledby="abstract-title">
+                <h2 id="abstract-title">Abstract</h2>
+                <p>We deduce Selberg’s eigenvalue conjecture for the full scalar spectrum of congruence quotients of the upper half-plane from the cover theorem in the anonymous Lean development <code>constantterm/gln</code>. The proof compares the trivial zeros forced by a Maass cusp form with the poles available in a second completion of the same partial Euler product. The first argument uses a Mellin transform of a finite sum of rational translates. The second integrates the squared modulus of that sum; to identify the unramified Euler factors it suffices to match the absolute squares of the normalized Hecke eigenvalues. A constraint on three-dimensional rotations then excludes the entire complementary interval.</p>
+                <p>Independently of the cover theorem, we determine the exact orders of the trivial zeros sufficiently far to the left and hence all gamma shifts modulo 2ℤ of any reflected completion, with multiplicities. Both deductions of the spectral bound use the same two arithmetic inputs. We do not assume the Grand Riemann Hypothesis (GRH). Given the two inputs, neither deduction uses the location of the zeros of the completed <i>L</i>-function.</p>
+            </section>
+
+            <div class="paper-links"><a class="button button-primary" href="SelbergTrivialZerosAndProjectiveTracesWithProofs.pdf">Full text (PDF)</a></div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="content-column">
+            <p><a href="/">Academic homepage of Siyuan Tang</a></p>
+        </div>
+    </footer>
+</body>
+</html>
